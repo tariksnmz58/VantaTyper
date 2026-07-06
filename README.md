@@ -45,7 +45,25 @@ VantaTyper, **CustomTkinter** kullanılarak tasarlanmış modern, şık ve karan
 
 ---
 
-## 🛠️ Kurulum & Çalıştırma
+## 💾 İndirme & Kullanım (Önerilen)
+
+Hiçbir Python kütüphanesi kurmanıza veya ayar yapmanıza gerek kalmadan VantaTyper'ı tek bir tıklamayla çalıştırabilirsiniz:
+
+1. Sağ taraftaki veya yukarıdaki **[Releases (Sürümler)](https://github.com/tariksnmz58/VantaTyper/releases/latest)** sayfasına gidin.
+2. En güncel sürümün altındaki **`VantaTyper.exe`** dosyasına tıklayıp bilgisayarınıza indirin.
+3. İndirdiğiniz `.exe` dosyasına çift tıklayarak programı hemen kullanmaya başlayın (Kurulum gerektirmez).
+
+### 📝 Adım Adım Kullanım
+- Program açıldığında "Yazılacak Metin" kutusuna yazdırmak istediğiniz yazıyı yapıştırın.
+- Kaydırma çubuklarından **Hız** ve **Doğallık** (Rastgele gecikme) seviyesini kendi tercihinize göre ayarlayın.
+- **BAŞLAT** butonuna basın. Program size bir geri sayım verecektir.
+- Geri sayım bitmeden, metnin yazılmasını istediğiniz alana (Word, Discord, oyun içi sohbet vs.) tıklayın. Süre dolduğunda VantaTyper sizin yerinize mükemmel bir doğallıkla yazmaya başlayacaktır!
+
+---
+
+## 🛠️ Kaynak Kodundan Çalıştırma (Geliştiriciler İçin)
+
+Eğer kodları incelemek, geliştirmek veya projeyi kendiniz derlemek isterseniz:
 
 1. Projeyi bilgisayarınıza indirin veya klonlayın:
 ```bash
