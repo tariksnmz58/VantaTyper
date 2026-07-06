@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00D2FF&height=250&section=header&text=VantaTyper%20v2.0.0&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Gelişmiş%20Otomatik%20Yazma%20ve%20Makro%20Aracı&descAlignY=55&descAlign=50&fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00D2FF&height=250&section=header&text=VantaTyper%20v2.0&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Gelişmiş%20Otomatik%20Yazma%20ve%20Makro%20Aracı&descAlignY=55&descAlign=50&fontColor=FFFFFF" width="100%" />
 
   **Python tabanlı, Türkçe destekli, yüksek performanslı ve insan doğallığında otomatik yazma yazılımı.**
   
