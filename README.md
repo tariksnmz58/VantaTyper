@@ -9,6 +9,10 @@
   ![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-24292E?style=for-the-badge&logo=python&logoColor=white)
   ![PyAutoGUI](https://img.shields.io/badge/Automation-PyAutoGUI-00C853?style=for-the-badge&logo=robot&logoColor=white)
   ![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+  <br><br>
+  
+  [![İndir - VantaTyper v2.0.0](https://img.shields.io/badge/İndir_-_VantaTyper_v2.0.0.exe-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tariksnmz58/VantaTyper/releases/latest)
 </div>
 
 <br>
